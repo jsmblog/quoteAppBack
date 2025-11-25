@@ -12,9 +12,8 @@ const app = express();
 app.use(express.json());
 app.use(cors({
     origin:[
-    'http://localhost:8100/api',
+    'http://localhost:5173',
     'https://quotes-espam.netlify.app',
-    'http://192.168.0.143:8100',
 ],
     methods: ['GET', 'POST', 'PUT', 'DELETE','OPTIONS'],
 }));
